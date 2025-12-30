@@ -1,0 +1,29 @@
+{
+  "name": "quiz",
+  "version": "0.1.0",
+  "description": "quiz slides generator",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/domfoy/quiz.git"
+  },
+  "keywords": [
+    "quiz",
+    "slides"
+  ],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/domfoy/quiz/issues"
+  },
+  "homepage": "https://github.com/domfoy/quiz#readme",
+  "dependencies": {
+    "js-yaml": "^4.1.1",
+    "lodash": "^4.17.21",
+    "pptxgenjs": "^4.0.1"
+  }
+}
