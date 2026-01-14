@@ -141,13 +141,13 @@ function buildQuestion(rawQuestion) {
     let answer = _.isArray(rawQuestion.answer)
       ? _.map(rawQuestion.answer, item => _.trim(item)).join(', ')
       : _.trim(rawQuestion.answer);
-    const choice = rawQuestion.question?.choice;
+    const choice = _.map(rawQuestion.question?.choice, choiceItem => _.trim(choiceItem));
     const sortedChoice = _.sortBy(choice);
     const answerChoiceIndex = _.findIndex(
       sortedChoice,
       value => value === answer
     );
-    const choicePrefix = sortedChoice
+    const choicePrefix = sortedChoice.length
       ? CHOICE_ITEM_INDEX[answerChoiceIndex]
       : '';
     answer = choicePrefix
