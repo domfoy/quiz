@@ -1,272 +1,404 @@
+# Quiz 2026. `ref` renvoie à data/questions-2026-candidates.md.
 - id: 1
-  points: 7
-  question: >
-    Quels sont les 7 pays dont le nom se termine en -stan ?
+  ref: L1
+  points: 10
+  keywords:
+    - liste
+  question: |-
+    Quels sont les 10 pays que le Danube traverse ou longe ?
   answer:
-    - Afghanistan
-    - Kazakhstan
-    - Kirghizistan
-    - Ouzbékistan
-    - Pakistan
-    - Tadjikistan
-    - Turkménistan
+    - "Allemagne"
+    - "Autriche"
+    - "Slovaquie"
+    - "Hongrie"
+    - "Croatie"
+    - "Serbie"
+    - "Roumanie"
+    - "Bulgarie"
+    - "Moldavie"
+    - "Ukraine"
+  sources:
+    - https://fr.wikipedia.org/wiki/Danube
 - id: 2
+  ref: N1
   points: 1
   keywords:
-  - business
-  - news
+    - news
   question:
-    main: >
-      En 2025, quelle entreprise a fait une offre de 83 milliards de dollars pour racheter Warner Bros, avant de voir Paramount surenchérir à hauteur de 103 milliards de dollars ?
+    main: |-
+      En janvier 2026, une étude a décrit Veronika, une Autrichienne qui se gratte avec une brosse et sait s'en servir comme d'un outil. Quel animal est-elle ?
     choice:
-      - ByteDance
-      - CANAL+
-      - Google
-      - Netflix
-  answer: Netflix
+      - "Une brebis"
+      - "Une chèvre"
+      - "Une truie"
+      - "Une vache"
+  answer: "Une vache"
+  sources:
+    - https://www.reussir.fr/lait/comportement-animal-veronika-la-vache-qui-bluffe-les-scientifiques
+    - https://www.letemps.ch/sciences/une-vache-autrichienne-capable-d-utiliser-des-outils-remet-en-question-l-intelligence-des-bovins
 - id: 3
+  ref: A1
   points: 1
   keywords:
-  - news
-  - religion
-  question: >
-    Quelle est la nationalité du nouveau pape, Léon XIV ?
-  answer: États-unien
+    - art
+  question:
+    main: |-
+      Dans quelle ville peut-on voir La Jeune Fille à la perle de Vermeer ?
+    choice:
+      - "Amsterdam"
+      - "Delft"
+      - "La Haye"
+      - "Paris"
+  answer: "La Haye"
+  sources:
+    - https://fr.wikipedia.org/wiki/La_Jeune_Fille_%C3%A0_la_perle
+    - https://www.mauritshuis.nl/en/our-collection/artworks/670-girl-with-a-pearl-earring
 - id: 4
-  points: 1
-  question:
-    main: >
-      Le final de la saison 3 de Squid Game présente un caméo surprise de quelle actrice ?
-    choice:
-    - Cate Blanchett
-    - Glen Close
-    - Meryl Streep
-    - Nicole Kidman
-  answer: Cate Blanchett
-- id: 5
-  points: 2
-  question: >
-    Identifier l'artiste et le titre de la chanson.
-  answer: Nirvana — Smells like teen spirit
-- id: 6
-  points: 2
-  question: >
-    Quels sont les 2 seuls pays d'Amérique latine sans frontière avec le Brésil ?
-  answer: Chili et Équateur
-- id: 7
-  points: 1
-  question:
-    main: >
-      Dans quel livre de Dan Brown son personnage le plus célèbre, Robert Langdon, fait-il sa première apparition ?
-    choice:
-      - Anges et Démons
-      - Da Vinci Code
-      - Deception Point
-      - Forteresse digitale
-  answer: Anges et Démons
-- id: 8
-  points: 1
-  question: Les chauves-souris sont-elles chauves ?
-  answer: Faux. Elles ont des poils sur le crâne.
-- id: 9
-  points: 1
-  question:
-    main: >
-      De quelle année date la Déclaration d’indépendance des Etats-Unis ?
-    choice:
-    - 1776
-    - 1783
-    - 1787
-  answer: 1776
-- id: 10
-  points: 1
-  question: Quel sport olympique peut notamment se disputer en "skiff", "deux de couple", ou "quatre sans barreur" ?
-  answer: L'aviron
-- id: 11
-  points: 1
-  question: Quelle ville des États-Unis a un nom espagnol signifiant "les plaines" ?
-  answer: Las Vegas
-- id: 12
-  points: 1
-  question: >
-    Quelle est la seule maladie humaine éradiquée dans le monde ?
-  answer: La variole
-- id: 13
-  points: 1
-  question: >
-    Quel pays actuel couvre la majorité des anciennes "Indes orientales néerlandaises" ?
-  answer: L'Indonésie
-- id: 14
+  ref: H1
   points: 1
   keywords:
-  - math
-  question: >
-    Une pizza taille normale fait 30 cm de rayon. Une pizza taille grande a une aire 44% plus grande. Quel est le rayon d'une pizza taille grande (en cm, arrondi au cm) ?
-  answer: 36 cm
-- id: 15
-  points: 2
-  keywords:
-  - tv
-  question: Trouver les 2 séries par leur générique.
-  answer: >
-    1. Severance
-
-    2. Stargate SG-1
-- id: entracte
-  points: 1
-  keywords:
-  - country
-  question: >
-    Selon le recensement de 2011, combien de langues sont parlées nativement par plus d'1 million d'habitants en Inde ?
+    - histoire
+  question: |-
+    Combien d'années a duré la guerre de Cent Ans ?
 
     L'équipe la plus proche remporte le point.
-  answer: 12
-- id: 16
-  points: 6
-  question: >
-    Quels sont les 6 pays / territoires que Donald Trump a suggéré vouloir annexer / acquérir / prendre le contrôle, au moins partiellement, en 2025 ?
-  answer:
-    - Canada
-    - Gaza
-    - Groenland
-    - Mexique
-    - Panama (canal)
-    - Venezuela
-- id: 17
-  points: 1
-  question: >
-    Quel film a les acteurs/actrices suivant-e-s au casting ?
-
-    - Ken Watanabe
-
-    - Cillian Murphy
-
-    - Marion Cotillard
-
-    - Tom Hardy
-
-    - Joseph Gordon-Levitt
-
-    - Leonardo DiCaprio
-  answer: Inception
-- id: 18
-  points: 1
-  question:
-    main: >
-      En août 2025, KPop Demon Hunters est devenu le film le plus regardé sur Netflix. Quelle tendance virale menant à des dangers pour la santé a-t'il inspiré ?
-    choice:
-      - Manger des nouilles instantanées chaudes le plus vite possible.
-      - Manger un Gimbap en une bouchée.
-      - Ouvrir autant de canettes de soda en 10 secondes que possible.
-      - Un challenge TikTok causant des cas d'hyperventilation.
-  answer: >
-    Manger des nouilles instantanées chaudes le plus vite possible.
-- id: 19
-  points: 4
-  question:
-    main: >
-      Quel a été le premier pays à accorder le droit de vote aux femmes ?
-    choice:
-      - Canada
-      - France
-      - Nouvelle-Zélande
-      - Royaume-Uni
-  answer: Nouvelle-Zélande
-- id: 20
+  answer: "116 ans (1337-1453)"
+  sources:
+    - https://fr.wikipedia.org/wiki/Guerre_de_Cent_Ans
+- id: 5
+  ref: M1
   points: 2
-  question: >
+  keywords:
+    - musique
+  question: |-
     Identifier l'artiste et le titre de la chanson.
-  answer: Dido — White Flag
-- id: 21
+  answer: "The Cranberries — Zombie"
+  sources:
+    - https://en.wikipedia.org/wiki/Zombie_(The_Cranberries_song)
+- id: 6
+  ref: C1
   points: 1
+  keywords:
+    - science
   question:
-    main: >
-      Quel était le coeur de métier de Samsung à son origine ?
+    main: |-
+      Combien de cœurs a une pieuvre ?
     choice:
-      - Concevoir des jouets en bois
-      - Fournir du matériel militaire
-      - Cuisiner des nouilles
-  answer: Cuisiner des nouilles
-- id: 22
+      - "1"
+      - "2"
+      - "3"
+      - "8"
+  answer: "3"
+  sources:
+    - https://www.nhm.ac.uk/discover/octopuses-keep-surprising-us-here-are-eight-examples-how.html
+- id: 7
+  ref: N3
   points: 1
+  keywords:
+    - news
+  question: |-
+    En juin 2026, le pape a béni une tour de 172,5 mètres. Quel édifice est ainsi devenu la plus haute église du monde ?
+  answer: "La Sagrada Família, à Barcelone"
+  sources:
+    - https://sagradafamilia.org/en/-/el-papa-lleo-xiv-presideix-la-missa-solemne-de-commemoracio-del-centenari-de-la-mort-d-antoni-gaudi-i-beneeix-la-torre-de-jesucrist
+- id: 8
+  ref: T3
+  points: 1
+  keywords:
+    - ados
   question:
-    main: >
-      Le dictionaire américain Merriam-Webster a désigné le mot "slop" comme mot de l'année 2025.
+    main: |-
+      Qu'est-ce qu'un « binky » chez le lapin ?
+    choice:
+      - "Un grognement quand on touche à sa gamelle"
+      - "Un saut de joie avec une torsion en l'air"
+      - "Une façon de dormir les yeux ouverts"
+      - "Une mèche de poils entre les oreilles"
+  answer: "Un saut de joie avec une torsion en l'air"
+  sources:
+    - https://www.torontohumanesociety.com/why-do-rabbits-binky/
+- id: 9
+  ref: X1
+  points: 1
+  keywords:
+    - math
+  question: |-
+    12 invités trinquent tous une fois les uns avec les autres. Combien de « tchin » entend-on ?
+  answer: "66 (12 × 11 ÷ 2)"
+  sources:
+    - https://en.wikipedia.org/wiki/Triangular_number
+- id: 10
+  ref: S1
+  points: 1
+  keywords:
+    - sport
+  question: |-
+    Vrai ou faux : la peinture et la littérature ont donné lieu à des médailles aux Jeux olympiques.
+  answer: "Vrai, de 1912 à 1948"
+  sources:
+    - https://en.wikipedia.org/wiki/Art_competitions_at_the_Summer_Olympics
+- id: 11
+  ref: G1
+  points: 1
+  keywords:
+    - géographie
+  question: |-
+    Avec quel pays la France partage-t-elle sa plus longue frontière terrestre ?
+  answer: "Le Brésil (730 km, en Guyane)"
+  sources:
+    - https://fr.wikipedia.org/wiki/Fronti%C3%A8re_entre_le_Br%C3%A9sil_et_la_France
+- id: 12
+  ref: T5
+  points: 2
+  keywords:
+    - ados
+  question: |-
+    Quels sont les prénoms des 2 personnages principaux de Grand Theft Auto VI, sorti en novembre 2026 ?
+  answer: "Lucia et Jason"
+  sources:
+    - https://fr.wikipedia.org/wiki/Grand_Theft_Auto_VI
+- id: 13
+  ref: N2
+  points: 1
+  keywords:
+    - news
+  question: |-
+    Quel pays a, en 2026, à la fois adopté l'euro et gagné l'Eurovision pour la première fois ?
+  answer: "La Bulgarie"
+  sources:
+    - https://www.ecb.europa.eu/euro/changeover/bulgaria/html/index.en.html
+    - https://www.npr.org/2026/05/16/nx-s1-5824393/eurovision-winner-dara-bangaranga-bulgaria-vienna-austria
+- id: 14
+  ref: H2
+  points: 1
+  keywords:
+    - histoire
+  question: |-
+    Cléopâtre a-t-elle vécu plus près dans le temps de la construction de la grande pyramide de Gizeh, ou des premiers pas de l'homme sur la Lune ?
+  answer: "Des premiers pas sur la Lune : environ 2 000 ans, contre environ 2 500 ans pour la pyramide"
+  sources:
+    - https://fr.wikipedia.org/wiki/Cl%C3%A9op%C3%A2tre_VII
+    - https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza
+    - https://www.nasa.gov/mission/apollo-11/
+- id: 15
+  ref: F3
+  points: 2
+  keywords:
+    - cinéma-tv
+  question: |-
+    Trouver les 2 séries par leur générique.
+  answer: |-
+    1. X-Files
 
-      Que signifie-t'il ?
-    choice:
-    - Abréviation d'une insulte d'origine française.
-    - Achat compulsif en ligne.
-    - Contenu numérique de faible qualité, généralement produit en grande quantité à l'aide de l'intelligence artificielle.
-    - Discours chaotique de politicien populiste.
-  answer: Contenu numérique de faible qualité, généralement produit en grande quantité à l'aide de l'intelligence artificielle.
-- id: 23
-  points: 4
-  question: >
-    Dans quels 4 pays actuels se trouvent (ou se trouvaient) les 7 merveilles du monde ?
+    2. Succession
+  sources:
+    - https://en.wikipedia.org/wiki/The_X-Files_(composition)
+    - https://en.wikipedia.org/wiki/Succession_(TV_series)
+- id: entracte
+  ref: E1
+  points: 1
+  keywords:
+    - entracte
+  question: |-
+    Combien de spectateurs au total ont assisté aux matchs de la Coupe du monde de football 2026 ?
+
+    L'équipe la plus proche remporte le point.
+  answer: "6 810 966"
+  sources:
+    - https://en.wikipedia.org/wiki/2026_FIFA_World_Cup
+    - https://inside.fifa.com/organisation/media-releases/world-cup-2026-numbers-unprecedented-operation-behind-biggest-sporting-event-history
+- id: 16
+  ref: L2
+  points: 7
+  keywords:
+    - liste
+  question: |-
+    Quels sont les 7 acteurs choisis pour incarner James Bond dans la série officielle de films, en comptant celui annoncé en novembre 2026 ?
   answer:
-  - Égypte
-  - Grèce
-  - Irak
-  - Turquie
-- id: 24
+    - "Sean Connery"
+    - "George Lazenby"
+    - "Roger Moore"
+    - "Timothy Dalton"
+    - "Pierce Brosnan"
+    - "Daniel Craig"
+    - "Robert Pattinson"
+  sources:
+    - https://www.wect.com/2026/11/16/robert-pattinson-is-named-7th-james-bond-taking-over-role-daniel-craig/
+- id: 17
+  ref: A2
   points: 1
+  keywords:
+    - art
+  question: |-
+    Quel écrivain est le seul à avoir reçu 2 fois le prix Goncourt, la seconde sous le pseudonyme d'Émile Ajar ?
+  answer: "Romain Gary"
+  sources:
+    - https://fr.wikipedia.org/wiki/Romain_Gary
+    - https://fr.wikipedia.org/wiki/Prix_Goncourt
+- id: 18
+  ref: N4
+  points: 1
+  keywords:
+    - news
   question:
-    main: >
-      Parmi les propositions, laquelle est un plat indien à base de légumineuses ?
+    main: |-
+      Le dictionnaire Collins a désigné « mogging » mot de l'année 2026. Que signifie-t-il ?
     choice:
-    - La dabba
-    - Le dahl
-    - Le lassi
-  answer: Le dahl
+      - "Éclipser quelqu'un, le surpasser"
+      - "Faire défiler des vidéos sans fin"
+      - "Quitter une soirée sans dire au revoir"
+      - "Vivre chez ses parents après 30 ans"
+  answer: "Éclipser quelqu'un, le surpasser"
+  sources:
+    - https://www.irishtimes.com/culture/books/2026/11/03/mogging-collins-word-of-the-year-for-2026-has-roots-in-the-manosphere/
+- id: 19
+  ref: C2
+  points: 1
+  keywords:
+    - science
+  question: |-
+    Vrai ou faux : sur Vénus, la planète met plus de temps à tourner sur elle-même qu'à faire le tour du Soleil.
+  answer: "Vrai : 243 jours terrestres contre 225"
+  sources:
+    - https://science.nasa.gov/venus/venus-facts/
+- id: 20
+  ref: M2
+  points: 2
+  keywords:
+    - musique
+  question: |-
+    Identifier l'artiste et le titre de la chanson.
+  answer: "Daft Punk — One More Time"
+  sources:
+    - https://en.wikipedia.org/wiki/One_More_Time_(Daft_Punk_song)
+- id: 21
+  ref: F1
+  points: 1
+  keywords:
+    - cinéma-tv
+  question: |-
+    Trouver le film par le casting :
+
+    - Luke Perry
+    - Ian Holm
+    - Chris Tucker
+    - Gary Oldman
+    - Milla Jovovich
+    - Bruce Willis
+  answer: "Le Cinquième Élément"
+  sources:
+    - https://fr.wikipedia.org/wiki/Le_Cinqui%C3%A8me_%C3%89l%C3%A9ment
+- id: 22
+  ref: H3
+  points: 1
+  keywords:
+    - histoire
+  question: |-
+    Trouver l'année commune :
+
+    - Le musée d'Orsay ouvre à Paris
+    - Top Gun sort au cinéma
+    - Maradona marque le « but du siècle »
+    - Catastrophe de Tchernobyl
+  answer: "1986"
+  sources:
+    - https://fr.wikipedia.org/wiki/Mus%C3%A9e_d%27Orsay
+    - https://fr.wikipedia.org/wiki/Top_Gun_(film)
+    - https://fr.wikipedia.org/wiki/Diego_Maradona
+    - https://fr.wikipedia.org/wiki/1986
+- id: 23
+  ref: N8
+  points: 1
+  keywords:
+    - news
+  question: |-
+    À 20 ans, qui est devenu en novembre 2026 le plus jeune champion du monde de l'histoire de la Formule 1 ?
+  answer: "Kimi Antonelli"
+  sources:
+    - https://www.aljazeera.com/sports/2026/11/2/kimi-antonelli-becomes-formula-ones-youngest-world-champion-in-mexico-city
+- id: 24
+  ref: G2
+  points: 1
+  keywords:
+    - géographie
+  question: |-
+    Quelle est la profondeur maximale, en mètres, du lac le plus profond du monde, le lac Baïkal ?
+
+    L'équipe la plus proche remporte le point.
+  answer: "1 642 m"
+  sources:
+    - https://fr.wikipedia.org/wiki/Lac_Ba%C3%AFkal
 - id: 25
+  ref: S2
   points: 1
   keywords:
-  - animal
-  question: >
-    "Alaska", "Bélier", et "Papillon anglais" sont des races de quel animal ?
-  answer: Le lapin
+    - sport
+  question:
+    main: |-
+      Depuis 2026, quel sportif français est le plus médaillé de l'histoire des Jeux olympiques, avec 9 médailles ?
+    choice:
+      - "Léon Marchand"
+      - "Martin Fourcade"
+      - "Quentin Fillon Maillet"
+      - "Teddy Riner"
+  answer: "Quentin Fillon Maillet"
+  sources:
+    - https://en.wikipedia.org/wiki/Quentin_Fillon_Maillet
 - id: 26
+  ref: N5
   points: 1
   keywords:
-  - news
-  question: >
-    Quel pays a été élu pays de l'année 2025 par le journal The Economist ? Notamment pour :
-
-    - avoir mis fin à 13 ans de guerre civile
-
-    - s'être débarassé de son dictateur
-
-    - avoir relancé l'économie
-  answer: La Syrie
+    - news
+  question: |-
+    Quel pays The Economist a-t-il élu pays de l'année 2026, après la défaite électorale d'un dirigeant resté 16 ans au pouvoir ?
+  answer: "La Hongrie"
+  sources:
+    - https://www.kyivpost.com/post/93427
+    - https://babel.ua/en/news/132600-hungary-named-the-economist-s-country-of-the-year-for-2026
 - id: 27
+  ref: T7
   points: 1
   keywords:
-  - business
-  question: >
-    Quelle entreprise tire son nom de l'expression "Joue bien" en danois ?
-  answer: Lego (de "Leg godt")
+    - ados
+  question: |-
+    Quelle marque de voitures de sport a été créée par un fabricant de tracteurs, et porte un taureau sur son logo ?
+  answer: "Lamborghini"
+  sources:
+    - https://fr.wikipedia.org/wiki/Ferruccio_Lamborghini
+    - https://en.wikipedia.org/wiki/Lamborghini
 - id: 28
+  ref: T4
   points: 1
-  question: >
-    Qui est apparu le premier sur Terre : les arbres ou les requins ?
-  answer: Les requins
+  keywords:
+    - ados
+  question: |-
+    Vrai ou faux : le lapin est un rongeur.
+  answer: "Faux. C'est un lagomorphe, comme le lièvre et le pika."
+  sources:
+    - https://fr.wikipedia.org/wiki/Lapin
 - id: 29
+  ref: X2
   points: 1
-  question: >
-    Une mère est actuellement 3 fois plus agée que sa fille.
-    Dans 5 ans, elle sera 5 fois plus agée que ne l'était sa fille il y a 5 ans.
-
-    Quels sont leurs ages actuels ?
-  answer: 15 ans et 45 ans
+  keywords:
+    - math
+  question: |-
+    Il est 3 h 15. Quel est l'angle, en degrés, entre les deux aiguilles de l'horloge ?
+  answer: "7,5° (15 × 0,5°)"
+  sources:
+    - https://en.wikipedia.org/wiki/Clock_angle_problem
 - id: 30
+  ref: M3
   points: 4
-  question: >
+  keywords:
+    - musique
+  question: |-
     3 chansons sorties la même année. Trouver les 3 artistes et l'année commune.
   answer:
-  - George Michael
-  - Madonna
-  - Stevie Wonder
-  - 1984
-
-
+    - "David Bowie"
+    - "Eurythmics"
+    - "The Police"
+    - "1983"
+  sources:
+    - https://en.wikipedia.org/wiki/Let%27s_Dance_(David_Bowie_song)
+    - https://en.wikipedia.org/wiki/Sweet_Dreams_(Are_Made_of_This)
+    - https://en.wikipedia.org/wiki/Every_Breath_You_Take

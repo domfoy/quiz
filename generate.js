@@ -28,6 +28,8 @@ function generateAnswerSheet(questions, filename) {
     lines.push(q.question);
     lines.push("---");
     lines.push(q.answer);
+    lines.push("");
+    lines.push(`Sources: ${q.sources.map(source => `<${source}>`).join(', ')}`);
 
     return lines.join("\n");
   }).join("\n---\n");
@@ -56,7 +58,7 @@ function createDeck(questions, includeAnswers, filename) {
     const id = q.id;
     const points = q.points;
     const question = q.question;
-    const choice = q.choice;
+    const choice = q.choice.length > 0;
     const answer = q.answer;
     const slide = ppt.addSlide({masterName: "MASTER"});
 
@@ -73,7 +75,7 @@ function createDeck(questions, includeAnswers, filename) {
     );
 
     slide.addText(
-      question,
+      includeAnswers ? question.replace(/\s*\n\s*/g, ' ') : question,
       {
         align: "center",
         bold: true,
@@ -129,6 +131,23 @@ function createDeck(questions, includeAnswers, filename) {
           w: "100%",
         }
       );
+
+      slide.addText(
+        q.sources.map((source, index) => ({
+          text: source,
+          options: {
+            breakLine: index < q.sources.length - 1,
+            hyperlink: { url: source }
+          }
+        })),
+        {
+          align: "center",
+          fontSize: 8,
+          h: "10%",
+          w: "100%",
+          y: "90%"
+        }
+      );
     }
   }
 
@@ -136,6 +155,10 @@ function createDeck(questions, includeAnswers, filename) {
 }
 
 function buildQuestion(rawQuestion) {
+  if (_.isEmpty(rawQuestion.sources)) {
+    throw new Error(`Question ${rawQuestion.id} has no source`);
+  }
+
   const question = _.trim(rawQuestion.question?.main
       ?? rawQuestion.question);
     let answer = _.isArray(rawQuestion.answer)
@@ -162,6 +185,7 @@ function buildQuestion(rawQuestion) {
     question,
     raw: rawQuestion,
     sortedChoice,
+    sources: rawQuestion.sources,
   };
 }
 

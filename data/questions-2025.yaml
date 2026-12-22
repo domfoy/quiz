@@ -1,0 +1,272 @@
+- id: 1
+  points: 7
+  question: >
+    Quels sont les 7 pays dont le nom se termine en -stan ?
+  answer:
+    - Afghanistan
+    - Kazakhstan
+    - Kirghizistan
+    - Ouzbékistan
+    - Pakistan
+    - Tadjikistan
+    - Turkménistan
+- id: 2
+  points: 1
+  keywords:
+  - business
+  - news
+  question:
+    main: >
+      En 2025, quelle entreprise a fait une offre de 83 milliards de dollars pour racheter Warner Bros, avant de voir Paramount surenchérir à hauteur de 103 milliards de dollars ?
+    choice:
+      - ByteDance
+      - CANAL+
+      - Google
+      - Netflix
+  answer: Netflix
+- id: 3
+  points: 1
+  keywords:
+  - news
+  - religion
+  question: >
+    Quelle est la nationalité du nouveau pape, Léon XIV ?
+  answer: États-unien
+- id: 4
+  points: 1
+  question:
+    main: >
+      Le final de la saison 3 de Squid Game présente un caméo surprise de quelle actrice ?
+    choice:
+    - Cate Blanchett
+    - Glen Close
+    - Meryl Streep
+    - Nicole Kidman
+  answer: Cate Blanchett
+- id: 5
+  points: 2
+  question: >
+    Identifier l'artiste et le titre de la chanson.
+  answer: Nirvana — Smells like teen spirit
+- id: 6
+  points: 2
+  question: >
+    Quels sont les 2 seuls pays d'Amérique latine sans frontière avec le Brésil ?
+  answer: Chili et Équateur
+- id: 7
+  points: 1
+  question:
+    main: >
+      Dans quel livre de Dan Brown son personnage le plus célèbre, Robert Langdon, fait-il sa première apparition ?
+    choice:
+      - Anges et Démons
+      - Da Vinci Code
+      - Deception Point
+      - Forteresse digitale
+  answer: Anges et Démons
+- id: 8
+  points: 1
+  question: Les chauves-souris sont-elles chauves ?
+  answer: Faux. Elles ont des poils sur le crâne.
+- id: 9
+  points: 1
+  question:
+    main: >
+      De quelle année date la Déclaration d’indépendance des Etats-Unis ?
+    choice:
+    - 1776
+    - 1783
+    - 1787
+  answer: 1776
+- id: 10
+  points: 1
+  question: Quel sport olympique peut notamment se disputer en "skiff", "deux de couple", ou "quatre sans barreur" ?
+  answer: L'aviron
+- id: 11
+  points: 1
+  question: Quelle ville des États-Unis a un nom espagnol signifiant "les plaines" ?
+  answer: Las Vegas
+- id: 12
+  points: 1
+  question: >
+    Quelle est la seule maladie humaine éradiquée dans le monde ?
+  answer: La variole
+- id: 13
+  points: 1
+  question: >
+    Quel pays actuel couvre la majorité des anciennes "Indes orientales néerlandaises" ?
+  answer: L'Indonésie
+- id: 14
+  points: 1
+  keywords:
+  - math
+  question: >
+    Une pizza taille normale fait 30 cm de rayon. Une pizza taille grande a une aire 44% plus grande. Quel est le rayon d'une pizza taille grande (en cm, arrondi au cm) ?
+  answer: 36 cm
+- id: 15
+  points: 2
+  keywords:
+  - tv
+  question: Trouver les 2 séries par leur générique.
+  answer: >
+    1. Severance
+
+    2. Stargate SG-1
+- id: entracte
+  points: 1
+  keywords:
+  - country
+  question: >
+    Selon le recensement de 2011, combien de langues sont parlées nativement par plus d'1 million d'habitants en Inde ?
+
+    L'équipe la plus proche remporte le point.
+  answer: 12
+- id: 16
+  points: 6
+  question: >
+    Quels sont les 6 pays / territoires que Donald Trump a suggéré vouloir annexer / acquérir / prendre le contrôle, au moins partiellement, en 2025 ?
+  answer:
+    - Canada
+    - Gaza
+    - Groenland
+    - Mexique
+    - Panama (canal)
+    - Venezuela
+- id: 17
+  points: 1
+  question: >
+    Quel film a les acteurs/actrices suivant-e-s au casting ?
+
+    - Ken Watanabe
+
+    - Cillian Murphy
+
+    - Marion Cotillard
+
+    - Tom Hardy
+
+    - Joseph Gordon-Levitt
+
+    - Leonardo DiCaprio
+  answer: Inception
+- id: 18
+  points: 1
+  question:
+    main: >
+      En août 2025, KPop Demon Hunters est devenu le film le plus regardé sur Netflix. Quelle tendance virale menant à des dangers pour la santé a-t'il inspiré ?
+    choice:
+      - Manger des nouilles instantanées chaudes le plus vite possible.
+      - Manger un Gimbap en une bouchée.
+      - Ouvrir autant de canettes de soda en 10 secondes que possible.
+      - Un challenge TikTok causant des cas d'hyperventilation.
+  answer: >
+    Manger des nouilles instantanées chaudes le plus vite possible.
+- id: 19
+  points: 4
+  question:
+    main: >
+      Quel a été le premier pays à accorder le droit de vote aux femmes ?
+    choice:
+      - Canada
+      - France
+      - Nouvelle-Zélande
+      - Royaume-Uni
+  answer: Nouvelle-Zélande
+- id: 20
+  points: 2
+  question: >
+    Identifier l'artiste et le titre de la chanson.
+  answer: Dido — White Flag
+- id: 21
+  points: 1
+  question:
+    main: >
+      Quel était le coeur de métier de Samsung à son origine ?
+    choice:
+      - Concevoir des jouets en bois
+      - Fournir du matériel militaire
+      - Cuisiner des nouilles
+  answer: Cuisiner des nouilles
+- id: 22
+  points: 1
+  question:
+    main: >
+      Le dictionaire américain Merriam-Webster a désigné le mot "slop" comme mot de l'année 2025.
+
+      Que signifie-t'il ?
+    choice:
+    - Abréviation d'une insulte d'origine française.
+    - Achat compulsif en ligne.
+    - Contenu numérique de faible qualité, généralement produit en grande quantité à l'aide de l'intelligence artificielle.
+    - Discours chaotique de politicien populiste.
+  answer: Contenu numérique de faible qualité, généralement produit en grande quantité à l'aide de l'intelligence artificielle.
+- id: 23
+  points: 4
+  question: >
+    Dans quels 4 pays actuels se trouvent (ou se trouvaient) les 7 merveilles du monde ?
+  answer:
+  - Égypte
+  - Grèce
+  - Irak
+  - Turquie
+- id: 24
+  points: 1
+  question:
+    main: >
+      Parmi les propositions, laquelle est un plat indien à base de légumineuses ?
+    choice:
+    - La dabba
+    - Le dahl
+    - Le lassi
+  answer: Le dahl
+- id: 25
+  points: 1
+  keywords:
+  - animal
+  question: >
+    "Alaska", "Bélier", et "Papillon anglais" sont des races de quel animal ?
+  answer: Le lapin
+- id: 26
+  points: 1
+  keywords:
+  - news
+  question: >
+    Quel pays a été élu pays de l'année 2025 par le journal The Economist ? Notamment pour :
+
+    - avoir mis fin à 13 ans de guerre civile
+
+    - s'être débarassé de son dictateur
+
+    - avoir relancé l'économie
+  answer: La Syrie
+- id: 27
+  points: 1
+  keywords:
+  - business
+  question: >
+    Quelle entreprise tire son nom de l'expression "Joue bien" en danois ?
+  answer: Lego (de "Leg godt")
+- id: 28
+  points: 1
+  question: >
+    Qui est apparu le premier sur Terre : les arbres ou les requins ?
+  answer: Les requins
+- id: 29
+  points: 1
+  question: >
+    Une mère est actuellement 3 fois plus agée que sa fille.
+    Dans 5 ans, elle sera 5 fois plus agée que ne l'était sa fille il y a 5 ans.
+
+    Quels sont leurs ages actuels ?
+  answer: 15 ans et 45 ans
+- id: 30
+  points: 4
+  question: >
+    3 chansons sorties la même année. Trouver les 3 artistes et l'année commune.
+  answer:
+  - George Michael
+  - Madonna
+  - Stevie Wonder
+  - 1984
+
+
