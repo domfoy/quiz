@@ -40,31 +40,29 @@
   ref: A1
   points: 1
   keywords:
-    - art
+    - business
   question:
     main: |-
-      Dans quelle ville peut-on voir La Jeune Fille à la perle de Vermeer ?
-    choice:
-      - "Amsterdam"
-      - "Delft"
-      - "La Haye"
-      - "Paris"
-  answer: "La Haye"
+      Quel est le nom de la première Ferrari 100 % électrique, présentée en mai 2026 ? Il signifie « lumière » en italien.
+  answer: Luce
   sources:
-    - https://fr.wikipedia.org/wiki/La_Jeune_Fille_%C3%A0_la_perle
-    - https://www.mauritshuis.nl/en/our-collection/artworks/670-girl-with-a-pearl-earring
+    - https://www.rte.ie/news/business/2026/0526/1575266-ferrari-luce-launch/
 - id: 4
-  ref: H1
+  ref: S2
   points: 1
   keywords:
-    - histoire
-  question: |-
-    Combien d'années a duré la guerre de Cent Ans ?
-
-    L'équipe la plus proche remporte le point.
-  answer: "116 ans (1337-1453)"
+    - sport
+  question:
+    main: |-
+      Depuis 2026, quel sportif français est le plus médaillé de l'histoire des Jeux olympiques, avec 9 médailles ?
+    choice:
+      - "Léon Marchand"
+      - "Martin Fourcade"
+      - "Quentin Fillon Maillet"
+      - "Teddy Riner"
+  answer: "Quentin Fillon Maillet"
   sources:
-    - https://fr.wikipedia.org/wiki/Guerre_de_Cent_Ans
+    - https://en.wikipedia.org/wiki/Quentin_Fillon_Maillet
 - id: 5
   ref: M1
   points: 2
@@ -118,32 +116,39 @@
   sources:
     - https://www.torontohumanesociety.com/why-do-rabbits-binky/
 - id: 9
-  ref: X1
+  ref: N2
   points: 1
   keywords:
-    - math
+    - news
   question: |-
-    12 invités trinquent tous une fois les uns avec les autres. Combien de « tchin » entend-on ?
-  answer: "66 (12 × 11 ÷ 2)"
+    Quel pays a, en 2026, à la fois adopté l'euro et gagné l'Eurovision pour la première fois ?
+  answer: "La Bulgarie"
   sources:
-    - https://en.wikipedia.org/wiki/Triangular_number
+    - https://www.ecb.europa.eu/euro/changeover/bulgaria/html/index.en.html
+    - https://www.npr.org/2026/05/16/nx-s1-5824393/eurovision-winner-dara-bangaranga-bulgaria-vienna-austria
 - id: 10
-  ref: S1
+  ref: N
   points: 1
   keywords:
-    - sport
-  question: |-
-    Vrai ou faux : la peinture et la littérature ont donné lieu à des médailles aux Jeux olympiques.
-  answer: "Vrai, de 1912 à 1948"
+    - news
+  question: 
+    main: |-
+      En 2026, le restorateur de la Basilique de San Lorenzo, à Rome, a été forcé de supprimer le visage d'un personnage sur une fresque. À qui ressemblait-il trop ?
+    choice:
+      - le restorateur lui-même
+      - la femme du restorateur
+      - Giorgia Meloni
+      - Taylor Swift
+  answer: "Giorgia Meloni"
   sources:
-    - https://en.wikipedia.org/wiki/Art_competitions_at_the_Summer_Olympics
+    - https://www.bbc.com/news/articles/cx2peyjzgl3o
 - id: 11
   ref: G1
   points: 1
   keywords:
     - géographie
   question: |-
-    Avec quel pays la France partage-t-elle sa plus longue frontière terrestre ?
+    Avec quel pays la France (incluant l'outre-mer) partage-t-elle sa plus longue frontière terrestre ?
   answer: "Le Brésil (730 km, en Guyane)"
   sources:
     - https://fr.wikipedia.org/wiki/Fronti%C3%A8re_entre_le_Br%C3%A9sil_et_la_France
@@ -158,16 +163,15 @@
   sources:
     - https://fr.wikipedia.org/wiki/Grand_Theft_Auto_VI
 - id: 13
-  ref: N2
+  ref: X1
   points: 1
   keywords:
-    - news
+    - math
   question: |-
-    Quel pays a, en 2026, à la fois adopté l'euro et gagné l'Eurovision pour la première fois ?
-  answer: "La Bulgarie"
+    12 invités trinquent tous une fois les uns avec les autres. Combien de « tchin » entend-on ?
+  answer: "66 (12 × 11 ÷ 2)"
   sources:
-    - https://www.ecb.europa.eu/euro/changeover/bulgaria/html/index.en.html
-    - https://www.npr.org/2026/05/16/nx-s1-5824393/eurovision-winner-dara-bangaranga-bulgaria-vienna-austria
+    - https://en.wikipedia.org/wiki/Triangular_number    
 - id: 14
   ref: H2
   points: 1
@@ -228,29 +232,26 @@
   ref: A2
   points: 1
   keywords:
-    - art
-  question: |-
-    Quel écrivain est le seul à avoir reçu 2 fois le prix Goncourt, la seconde sous le pseudonyme d'Émile Ajar ?
-  answer: "Romain Gary"
-  sources:
-    - https://fr.wikipedia.org/wiki/Romain_Gary
-    - https://fr.wikipedia.org/wiki/Prix_Goncourt
+    - monde
+  question: 
+    main: |-
+      Selon l'OMS, combien y a t'il d'obèses dans le monde?
+    choice:
+      - "500 millions"
+      - "1 milliard"
+      - "2 milliards"
+      - "3 milliards"
+  answer: "1 milliard"
 - id: 18
   ref: N4
   points: 1
   keywords:
     - news
-  question:
-    main: |-
-      Le dictionnaire Collins a désigné « mogging » mot de l'année 2026. Que signifie-t-il ?
-    choice:
-      - "Éclipser quelqu'un, le surpasser"
-      - "Faire défiler des vidéos sans fin"
-      - "Quitter une soirée sans dire au revoir"
-      - "Vivre chez ses parents après 30 ans"
-  answer: "Éclipser quelqu'un, le surpasser"
+  question: |-
+      À sa mort en 2017, quel artiste la presse anglo-saxonne qualifiait-elle de "plus grande star du rock dont vous n'avez jamais entendu parler" ?
+  answer: "Johnny Hallyday"
   sources:
-    - https://www.irishtimes.com/culture/books/2026/11/03/mogging-collins-word-of-the-year-for-2026-has-roots-in-the-manosphere/
+    - https://www.bbc.com/news/av/world-europe-42259436
 - id: 19
   ref: C2
   points: 1
@@ -320,37 +321,28 @@
   ref: G2
   points: 1
   keywords:
-    - géographie
+    - nature
   question: |-
-    Quelle est la profondeur maximale, en mètres, du lac le plus profond du monde, le lac Baïkal ?
-
-    L'équipe la plus proche remporte le point.
-  answer: "1 642 m"
-  sources:
-    - https://fr.wikipedia.org/wiki/Lac_Ba%C3%AFkal
+    Au sens botanique, lequel de ces fruits est une baie : la banane ou la fraise ?
+  answer: "La banane. La fraise est un faux-fruit"
 - id: 25
-  ref: S2
+  ref: H1
   points: 1
   keywords:
-    - sport
-  question:
+    - business
+  question: 
     main: |-
-      Depuis 2026, quel sportif français est le plus médaillé de l'histoire des Jeux olympiques, avec 9 médailles ?
-    choice:
-      - "Léon Marchand"
-      - "Martin Fourcade"
-      - "Quentin Fillon Maillet"
-      - "Teddy Riner"
-  answer: "Quentin Fillon Maillet"
+      Quelle marque de confiserie américaine a été fondée en 1941 par Forrest E. Mars Sr. et Bruce Merrie ?
+  answer: "M&M's"
   sources:
-    - https://en.wikipedia.org/wiki/Quentin_Fillon_Maillet
+    - https://en.wikipedia.org/wiki/M%26M%27s
 - id: 26
   ref: N5
   points: 1
   keywords:
     - news
   question: |-
-    Quel pays The Economist a-t-il élu pays de l'année 2026, après la défaite électorale d'un dirigeant resté 16 ans au pouvoir ?
+    Quel pays européen The Economist a-t-il élu pays de l'année 2026, après la défaite électorale d'un dirigeant resté 16 ans au pouvoir ?
   answer: "La Hongrie"
   sources:
     - https://www.kyivpost.com/post/93427

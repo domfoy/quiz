@@ -1,0 +1,20 @@
+Angelina Jolie
+Scarlett Johansson
+Tom Hardy
+Rowan Atkinson
+Adele
+Nicole Kidman
+Hugh Laurie
+Steve Carell
+Sean Connery
+Alec Baldwin
+Jessica Biel
+Leonardo DiCaprio
+Bruce Willis
+Daniel Day-Lewis
+Liv Tyler
+Taylor Swift
+Penelope Cruz
+Chris Hemsworth
+Natalie Portman
+Christoph Waltz
